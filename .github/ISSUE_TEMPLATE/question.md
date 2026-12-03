@@ -6,7 +6,7 @@ labels: question
 assignees: ''
 
 ---
-**Thank you for taking the time to help improve Ansible-Lockdown! Please join the conversation on the [Discord Server](https://www.lockdownenterprise.com/discord)
+**Thank you for taking the time to help improve Ansible-Lockdown! Please join the conversation on the [Discord Server](https://www.lockdownenterprise.com/discord)**
 
 **Have you checked [ReadtheDocs](https://ansible-lockdown.readthedocs.io/en/latest/)?:**
 
