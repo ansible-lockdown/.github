@@ -12,7 +12,7 @@
 
 | Remediation Roles | Audit Profiles |
 | :----: | :----: |
-|[<img src="https://github.com/ansible-lockdown/.github/raw/main/profile/images/ansible.png" width="150" height="77" alt="Ansible by RedHat" />](https://www.ansible.com)|[<img src="https://github.com/ansible-lockdown/.github/raw/main/profile/images/github-mark.png" width="150" height="150" alt="Syver on GitHub" />](https://github.com/krameff/syver)|
+|[<img src="https://github.com/ansible-lockdown/.github/raw/main/profile/images/ansible.png" width="150" height="77" alt="Ansible by RedHat" />](https://www.ansible.com)|[<img src="https://syver.readthedocs.io/en/latest/images/syver-logo.svg" width="150" height="150" alt="Syver on GitHub" />](https://github.com/krameff/syver)|
 |<h2>[Ansible]</h2>by RedHat <br>|<h2>[Syver]</h2>a fork of Goss<br>|
 
 ## What is it?
