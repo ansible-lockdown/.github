@@ -13,6 +13,8 @@ ___
 
 **Have you checked [ReadtheDocs](https://ansible-lockdown.readthedocs.io/en/latest/)?:**
 
+## Bug Report
+
 **Describe the Issue**
 A clear and concise description of what the bug is.
 
