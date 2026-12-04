@@ -12,7 +12,7 @@
 
 | Remediation Roles | Audit Profiles |
 | :----: | :----: |
-|[<img src="https://github.com/ansible-lockdown/.github/raw/main/profile/images/ansible.png" width="150" height="77" alt="Ansible by RedHat" />](https://www.ansible.com)|[<img src="https://github.com/ansible-lockdown/.github/raw/main/profile/images/github-mark.png" width="150" height="150" alt="Syver on GitHub" />](https://github.com/krameff/syver)|
+|[<img src="https://github.com/ansible-lockdown/.github/raw/main/profile/images/ansible.png" width="150" height="77" alt="Ansible by RedHat" />](https://www.ansible.com)|[<img src="https://syver.readthedocs.io/en/latest/images/syver-logo.svg" width="150" height="150" alt="Syver on GitHub" />](https://github.com/krameff/syver)|
 |<h2>[Ansible]</h2>by RedHat <br>|<h2>[Syver]</h2>a fork of Goss<br>|
 
 ## What is it?
@@ -80,6 +80,7 @@ Based upon industry recognized benchmarks and best practices, using leading prod
 |--|--|--|
 |Amazon2|[Amazon2-CIS]|[Amazon2-CIS-Audit]|
 |Amazon2023|[Amazon2023-CIS]|[Amazon2023-CIS-Audit]|
+|Amazon2027|[Amazon2027-CIS]|[Amazon2027-CIS-Audit]|
 |DEBIAN11|[DEBIAN11-CIS]|[DEBIAN11-CIS-Audit]|
 |DEBIAN12|[DEBIAN12-CIS]|[DEBIAN12-CIS-Audit]|
 |DEBIAN13|[DEBIAN13-CIS]|[DEBIAN13-CIS-Audit]|
@@ -90,7 +91,7 @@ Based upon industry recognized benchmarks and best practices, using leading prod
 |SUSE16|[SUSE16-CIS]|[SUSE16-CIS-Audit]|
 |UBUNTU22|[UBUNTU22-CIS]|[UBUNTU22-CIS-Audit]|
 |UBUNTU24|[UBUNTU24-CIS]|[UBUNTU24-CIS-Audit]|
-|UBUNTU26|![Static Badge][Coming Soon]|![Static Badge][Coming Soon]|
+|UBUNTU26|[UBUNTU26-CIS]|[UBUNTU26-CIS-Audit]|
 
 #### CIS-Windows
 
@@ -240,6 +241,8 @@ CIS Repo links
 [Amazon2-CIS-Audit]: https://github.com/ansible-lockdown/AMAZON2-CIS-Audit
 [Amazon2023-CIS]: https://github.com/ansible-lockdown/AMAZON2023-CIS
 [Amazon2023-CIS-Audit]: https://github.com/ansible-lockdown/AMAZON2023-CIS-Audit
+[Amazon2027-CIS]: https://github.com/ansible-lockdown/AMAZON2027-CIS
+[Amazon2027-CIS-Audit]: https://github.com/ansible-lockdown/AMAZON2027-CIS-Audit
 [DEBIAN11-CIS]: https://github.com/ansible-lockdown/DEBIAN11-CIS
 [DEBIAN11-CIS-Audit]: https://github.com/ansible-lockdown/DEBIAN11-CIS-Audit
 [DEBIAN12-CIS]: https://github.com/ansible-lockdown/DEBIAN12-CIS
@@ -266,6 +269,8 @@ CIS Repo links
 [UBUNTU22-CIS-Audit]: https://github.com/ansible-lockdown/UBUNTU22-CIS-Audit
 [UBUNTU24-CIS]: https://github.com/ansible-lockdown/UBUNTU24-CIS
 [UBUNTU24-CIS-Audit]: https://github.com/ansible-lockdown/UBUNTU24-CIS-Audit
+[UBUNTU26-CIS]: https://github.com/ansible-lockdown/UBUNTU26-CIS
+[UBUNTU26-CIS-Audit]: https://github.com/ansible-lockdown/UBUNTU26-CIS-Audit
 
 [Windows-10-CIS]: https://github.com/ansible-lockdown/Windows-10-CIS
 [Windows-11-CIS]: https://github.com/ansible-lockdown/Windows-11-CIS
