@@ -6,7 +6,14 @@ labels: bug
 assignees: ''
 
 ---
+
+**Thank you for taking the time to help improve Ansible-Lockdown! Please join the conversation on the [Discord Server](https://www.lockdownenterprise.com/discord)**
+
+___
+
 **Have you checked [ReadtheDocs](https://ansible-lockdown.readthedocs.io/en/latest/)?:**
+
+## Bug Report
 
 **Describe the Issue**
 A clear and concise description of what the bug is.
@@ -22,7 +29,7 @@ What controls are being affected by the issue
 
 **Environment (please complete the following information):**
 
-- branch being used: [e.g. devel]
+- branch being used: [e.g. devel,sha]
 - Ansible Version: [e.g. 2.10]
 - Host Python Version: [e.g. Python 3.7.6]
 - Ansible Server Python Version: [e.g. Python 3.7.6]
